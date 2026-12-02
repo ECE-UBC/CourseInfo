@@ -1,0 +1,400 @@
+% Generated from syllabus Markdown. Compile twice with XeLaTeX.
+% This file is self-contained; edits to it are protected on later exports.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.7in,top=0.8in,bottom=0.7in,headheight=22pt,headsep=16pt]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{IBMPlexSans-Regular.otf}{
+  \setmainfont{IBMPlexSans}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+}{\setmainfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf,ItalicFont=lmsans10-oblique.otf,BoldItalicFont=lmsans10-boldoblique.otf]}
+\IfFontExistsTF{IBMPlexSerif-Regular.otf}{
+  \newfontfamily\syllabustitlefont{IBMPlexSerif}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+}{\newfontfamily\syllabustitlefont{lmroman10-regular.otf}}
+\IfFontExistsTF{IBMPlexMono-Regular.otf}{
+  \setmonofont{IBMPlexMono}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+}{\setmonofont{lmmono10-regular.otf}}
+\renewcommand{\sfdefault}{\rmdefault}
+\newfontfamily\syllabusphoneticfont{CharisSIL-Regular.ttf}
+\usepackage[table]{xcolor}
+\definecolor{SyllabusNavy}{HTML}{142D42}
+\definecolor{SyllabusBlue}{HTML}{0077A3}
+\definecolor{SyllabusPale}{HTML}{EFF5F8}
+\definecolor{SyllabusBorder}{HTML}{D9D9D9}
+\usepackage{array,longtable,booktabs,calc,amsmath,amssymb}
+\usepackage{fancyhdr,titlesec,enumitem,needspace}
+\usepackage[unicode,colorlinks=true,linkcolor=SyllabusBlue,urlcolor=SyllabusBlue,breaklinks=true]{hyperref}
+\urlstyle{same}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\ttfamily UBC Electrical and Computer Engineering}
+\fancyfoot[L]{\footnotesize\ttfamily ECE / COURSE SYLLABUS}
+\fancyfoot[R]{\footnotesize\ttfamily PAGE \thepage}
+\renewcommand{\headrulewidth}{0.7pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{SyllabusBlue}\leaders\hrule height \headrulewidth\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\LTpre}{3pt}
+\setlength{\LTpost}{5pt}
+\setlength{\tabcolsep}{6pt}
+\setlength{\emergencystretch}{2em}
+\arrayrulecolor{SyllabusBorder}
+\setlist[itemize]{nosep,leftmargin=1.5em,topsep=3pt}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{14}{17}\selectfont}{}{0pt}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\fontsize{12}{15}\selectfont}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{12pt}{5pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{4pt}
+\newcommand{\syllabuslabel}[2]{\ifnum#1>1\clearpage\fi{\color{SyllabusBlue}\ttfamily\small #1\quad /\quad #2\par}\vspace{8pt}}
+\newcommand{\syllabustitle}[1]{\hypersetup{pdftitle={#1}}{\raggedright\syllabustitlefont\fontsize{30}{35}\selectfont #1\par}\vspace{3pt}}
+\newcommand{\syllabusheading}[1]{{\raggedright\sffamily\bfseries\fontsize{25}{29}\selectfont #1\par}\vspace{10pt}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+\begin{document}
+\syllabuslabel{01}{COURSE OVERVIEW}
+
+\syllabustitle{ELEC 416: Quantum Dots and Device (3~credits)}
+
+\subsection{\texorpdfstring{Course description (\href{https://vancouver.calendar.ubc.ca/course-descriptions/courses/elecv-416-quantum-dots-and-device-applications}{calendar entry})}{Course description (calendar entry)}}\label{course-description-calendar-entry}
+
+Theory and modelling techniques of 0-dimensional structures. Electronic, magnetic, and optical properties of quantum dots. Current and future applications of quantum dots including: single electron transistors, quantum dot lasers, optical detectors.
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.32\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.68\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Prerequisites}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright None\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Corequisites}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright None\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+\subsection{Teaching team and communication}\label{teaching-team-and-communication}
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.32\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.68\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Course contact}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright Konrad Walus\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Email}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \href{mailto:konradw@ece.ubc.ca}{\nolinkurl{konradw@ece.ubc.ca}}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Office hours}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}instructor office hours{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Teaching assistants}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}names, roles, contact details and office hours{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Course site}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Canvas or website link{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Discussion forum}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}link and intended use{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Communication}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}where announcements appear, how to ask questions, and expected response time{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+\Needspace{225pt}
+
+\subsection{Meetings and contact hours}\label{meetings-and-contact-hours}
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.2\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.61\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.19\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Activity}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Schedule and location}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Hours per week}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endfirsthead
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Activity}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Schedule and location}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Hours per week}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endhead
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright Lectures\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Schedule and location{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright 3\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright Laboratories / tutorials / studios\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Activity allocation and location{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright 0\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+Course format: {[}Delivery mode and participation expectations{]}. All stated times use {[}Time zone{]}.
+
+\subsection{Place of learning}\label{place-of-learning}
+
+Our course meets on UBC's Point Grey campus, on the traditional, ancestral, and unceded territory of the {\syllabusphoneticfont xʷməθkʷəy̓əm} (Musqueam) people.
+
+\syllabuslabel{02}{LEARNING OUTCOMES}
+
+\syllabusheading{Learning outcomes, graduate attributes, academic units}
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.17\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.83\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Outcome}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{What you will be able to do}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endfirsthead
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Outcome}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{What you will be able to do}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endhead
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{LO1}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Approved learning outcomes{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+\syllabusheading{Graduate attributes}
+
+KBE = A knowledge base for engineering; PBA = Problem analysis; INV = Investigation; DES = Design; ETO = Use of engineering tools; ITW = Individual and team work; COM = Communication skills; PRO = Professionalism; ISE = Impact of engineering on society and the environment; EEQ = Ethics and equity; EPM = Economics and project management; LLL = Life-long learning.
+
+I = introduced; D = developed; A = applied. --- = no mapping recorded. Levels describe course experience, not student achievement grades.
+
+{\small\setlength{\tabcolsep}{2pt}
+\begin{longtable}{|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.083333333333333\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{KBE}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{PBA}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{INV}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{DES}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{ETO}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{ITW}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{COM}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{PRO}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{ISE}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{EEQ}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{EPM}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{LLL}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endfirsthead
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{KBE}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{PBA}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{INV}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{DES}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{ETO}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{ITW}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{COM}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{PRO}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{ISE}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{EEQ}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{EPM}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{LLL}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endhead
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering D\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering D\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering I\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering ---\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+\subsection{Accreditation units (AU)}\label{accreditation-units-au}
+
+MAT = Mathematics; NSC = Natural science; ESC = Engineering science; EDE = Engineering design; CST = Complementary studies. AU are distinct from academic credits.
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.15\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.1416667\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.1416667\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.1416667\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.1416667\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.1416667\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.1416665\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{Measure}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{MAT}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{NSC}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{ESC}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{EDE}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{CST}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{Total}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endfirsthead
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{Measure}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{MAT}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{NSC}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{ESC}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{EDE}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{CST}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{Total}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endhead
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering Fraction (\%)\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 0\%\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 0\%\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 50\%\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 50\%\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 0\%\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \textbf{100\%}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering AU\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 0\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 0\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 18.3\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 18.3\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 0\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \textbf{36.6}\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+\syllabuslabel{03}{WEEKLY PLAN}
+
+\syllabusheading{Weekly topics and course activities}
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.14\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.86\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{Week}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Topics, readings, activities}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endfirsthead
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering \color{white}\bfseries \textbf{Week}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Topics, readings, activities}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endhead
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 01\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 02\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 03\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 04\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 05\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 06\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 07\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 08\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 09\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 10\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 11\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 12\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\centering 13\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Topics, readings, activities{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+\syllabuslabel{04}{ACTIVITIES AND ASSESSMENT}
+
+\subsection{Learning activities}\label{learning-activities}
+
+{[}Learning activities, preparation and participation expectations{]}
+
+\syllabusheading{Assessments and grading}
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.205\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.1\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.165\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.53\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Assessment}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Weight}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Week or period}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Outcomes} \textbf{/} \textbf{GAs}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endfirsthead
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Assessment}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Weight}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Week or period}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Outcomes} \textbf{/} \textbf{GAs}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endhead
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Assessment{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}\%{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Week / period{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}LO IDs{]}\\
+{[}GA codes{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Assessment{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}\%{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Week / period{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}LO IDs{]}\\
+{[}GA codes{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Assessment{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}\%{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Week / period{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}LO IDs{]}\\
+{[}GA codes{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Assessment{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}\%{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Week / period{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}LO IDs{]}\\
+{[}GA codes{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Assessment{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}\%{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Week / period{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}LO IDs{]}\\
+{[}GA codes{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+Final grade: {[}state the calculation, any dropped scores or rounding rules, and any minimum component requirements and their consequences{]}.
+
+\syllabuslabel{05}{POLICIES}
+
+\subsection{Feedback and review of marked work}\label{feedback-and-review-of-marked-work}
+
+{[}State when and where feedback will be available. Describe how and by when students can request a check of a marking error, what they must submit, and the scope of re-marking.{]}
+
+Students can request a formal review of final grades/standing: \href{https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/review-assigned-standing}{UBC review of assigned standing}
+
+\subsection{Late and missed work}\label{late-and-missed-work}
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.32\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.68\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Late submissions}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}grace period, penalty, maximum lateness and submission process{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Missed in-class assessments}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}notification route and available arrangements{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \textbf{Missed laboratory/project work}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}make-up or equivalent arrangements and essential requirements{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+Approved academic concessions may change these arrangements. See academic concessions below. {[}Specify which extensions, make-up assessments or reweighting arrangements are available in this course and any limits.{]}
+
+\subsubsection{Academic integrity}\label{academic-integrity}
+
+Your submitted work must represent your own understanding and contributions. Follow the collaboration, resource and artificial intelligence (AI) rules for each assessment. Acknowledge sources, reused code and assistance. Do not fabricate results or present another person's work as your own. Reusing previously assessed work requires prior approval and attribution. Suspected misconduct is addressed through UBC procedures.
+
+Course-specific expectations: {[}state what discussion, code sharing, shared data, collaboration and external resources are permitted; distinguish individual and group submissions{]}.
+
+\href{https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/student-conduct-and-discipline/discipline-academic-misconduct/3-academic-misconduct-ubc-students}{Academic Misconduct by UBC Students}
+
+\subsubsection{Generative AI usage}\label{generative-ai-usage}
+
+For assessed work, use generative AI only for the activities expressly permitted in the table and assessment instructions. This includes generative features in editors, coding assistants, search and translation tools. If a tool or use is not covered, then ask the teaching team before using it.
+
+\textbf{Learning rationale:} {[}explain how the permitted and restricted uses support the course outcomes{]}.
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.2\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.52\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.28\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Assessment or stage}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Permitted use and limits}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Disclosure required}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endfirsthead
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Assessment or stage}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Permitted use and limits}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Disclosure required}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endhead
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Exams and quizzes{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}State whether prohibited; specify exceptions, if any{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}None / specified record{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Assignments and labs{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Specify allowed tasks and prohibited generation of assessed work{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Tool, task, affected parts and checks{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Project stages{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Specify permissions for each stage{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Acknowledgement and any process evidence{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+Where AI use is permitted, you remain responsible for the accuracy and attribution of your submission. Disclosure does not make a prohibited use acceptable. {[}Specify whether prompts, interaction records or a no-use declaration are required.{]}
+
+Acknowledgement example: ``I used {[}tool and model/version, if known{]} on {[}date{]} for {[}task{]}. I retained or adapted {[}parts{]}. I checked the result by {[}tests, calculations or source verification{]}.''
+
+Do not upload personal or confidential information, unpublished assessment questions, or others' materials unless the necessary permissions and approved arrangements are in place.
+
+\syllabuslabel{06}{COURSE MATERIALS AND RESOURCES}
+
+\syllabusheading{Materials and laboratory work}
+
+\subsubsection{Learning materials and costs}\label{learning-materials-and-costs}
+
+{\small
+\begin{longtable}{|p{\dimexpr 0.38\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.19\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|p{\dimexpr 0.43\linewidth-2\tabcolsep-1.6\arrayrulewidth\relax}|}
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Resource or activity}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Required or optional}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Estimated cost and access}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endfirsthead
+\hline
+\rowcolor{SyllabusNavy}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Resource or activity}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Required or optional}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright \color{white}\bfseries \textbf{Estimated cost and access}\par\vspace{1.5pt}\end{minipage} \\\hline
+\endhead
+\endfoot
+\endlastfoot
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Texts / readings or none{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Required / optional{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Cost and access{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Software / platform or none{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Required / optional{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Cost and access{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\rowcolor{SyllabusPale}
+\begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Equipment / materials or none{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Required / optional{]}\par\vspace{1.5pt}\end{minipage} & \begin{minipage}[t]{\linewidth}\setlength{\parskip}{0pt}\vspace{1.5pt}\raggedright {[}Cost and access{]}\par\vspace{1.5pt}\end{minipage} \\\hline
+\end{longtable}
+}
+
+Estimated total required cost: {[}CAD amount{]}. {[}State any approved exception relevant to a paid assessment platform.{]} Technical requirements and help: {[}device, software, connectivity and support{]}.
+
+\subsubsection{\texorpdfstring{Laboratory experience and safety (\href{https://eng-services.ece.ubc.ca/safety/}{ECE safety and laboratory requirements})}{Laboratory experience and safety (ECE safety and laboratory requirements)}}\label{laboratory-experience-and-safety-ece-safety-and-laboratory-requirements}
+
+Laboratory format: {[}Format or not applicable{]}.\\
+Number of experiences: {[}Number or not applicable{]}.\\
+Preparation and supervision: {[}Preparation, group size and equipment access{]}.\\
+Safety instruction: {[}Confirm{]}. Safety verification: {[}Confirm{]}.\\
+Course safety arrangements: {[}Training, hazards, room rules, checks and remediation or not applicable{]}.
+
+\syllabuslabel{07}{STUDENT SUPPORT}
+
+\syllabusheading{Support and course participation}
+
+\subsubsection{Academic concessions}\label{academic-concessions}
+
+If illness, compassionate circumstances or conflicting responsibilities affect your work, then notify the instructor as soon as possible. Engineering students should use the appropriate Engineering Academic Services (EAS) concession form promptly, generally within 72 hours. In-term arrangements require instructor confirmation. For a missed final examination or end-of-term requirement, follow the EAS final-exam concession process; EAS decides these requests. Students from other faculties should contact their home advising office.
+
+A self-declaration may support a first short acute illness or compassionate request under UBC policy. Submit sensitive supporting information through the appropriate advising process. Available course arrangements are described in the section on late and missed work.
+
+\href{https://academicservices.engineering.ubc.ca/exams-grades/academic-concession/}{EAS academic concession procedures and forms}
+
+\href{https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/academic-concession}{UBC Academic Concession policy}
+
+\subsubsection{Accessibility and accommodations}\label{accessibility-and-accommodations}
+
+For disability-related accommodations, contact the Centre for Accessibility early and share your accommodation letter through its process. Please raise course participation barriers with the instructor. For religious observances, or cultural observances covered by UBC's policy for First Nations, Métis and Inuit students, request accommodation as early as possible, normally at least 14 days ahead.
+
+\href{https://students.ubc.ca/about-student-services/centre-for-accessibility/}{Centre for Accessibility}
+
+\href{https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/academic-accommodation-all-students-religious-observances-and-cultural-observances-first-nations}{Religious and Indigenous cultural observance accommodations}
+
+\subsubsection{University values and policies}\label{university-values-and-policies}
+
+UBC provides resources to support student learning and to maintain healthy lifestyles but recognizes that sometimes crises arise and so there are additional resources to access including those for survivors of sexual violence. UBC values respect for the person and ideas of all members of the academic community. Harassment and discrimination are not tolerated nor is suppression of academic freedom.
+
+UBC provides appropriate accommodation for students with disabilities and for religious, spiritual and cultural observances. UBC values academic honesty and students are expected to acknowledge the ideas generated by others and to uphold the highest academic standards in all of their actions.
+
+\href{https://senate.ubc.ca/vancouver/policies-resources-support-student-success/}{Details of the policies and how to access support are available here.}
+
+\subsubsection{ECE support}\label{ece-support}
+
+{[}Add any course-specific learning support and unit resources.{]}
+
+ECE's wellbeing page connects you with student support and learning resources. We expect respectful participation in class, laboratories, group work and online discussions.
+
+\href{https://ece.ubc.ca/student-life/student-wellness/}{ECE student wellbeing and support}
+\end{document}
