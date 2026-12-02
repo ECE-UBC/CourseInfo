@@ -21,17 +21,34 @@ verified course information and adjust the weekly table to match the actual
 schedule. Use teaching weeks and relative assessment periods for a syllabus
 intended to remain reusable across offerings.
 
-The LaTeX template is self-contained. To build a PDF, install XeLaTeX and the
-Charis SIL font (provided by a full TeX Live distribution), then run:
+### Fonts
+
+The template uses IBM Plex Sans for body text, IBM Plex Serif for the course
+title, and IBM Plex Mono for labels. LaTeX uses Charis SIL for the Musqueam
+name in the place-of-learning statement. The repository includes the font
+files and their SIL Open Font License (OFL) notices. [IBM Plex files and
+license](syllabus/fonts/ibm-plex/) · [Charis SIL file and
+license](syllabus/fonts/charis-sil/)
+
+For Word, install the bundled IBM Plex OpenType (`.otf`) files through your
+operating system, then reopen Word. The bundle includes Regular, Bold, Italic
+and Bold Italic for each IBM Plex family.
+
+The LaTeX template includes its own preamble. To compile it using the bundled
+fonts, install XeLaTeX and run this command from the repository root.
 
 ```sh
+OPENTYPEFONTS="$PWD/syllabus/fonts/ibm-plex:" \
+TTFONTS="$PWD/syllabus/fonts/charis-sil:" \
 latexmk -xelatex syllabus/templates/Syllabus.tex
 ```
 
-IBM Plex Sans, Serif and Mono OpenType fonts match the department template.
-LaTeX uses Latin Modern when IBM Plex is unavailable. On macOS, if XeLaTeX
-cannot find fonts installed for your account, prefix the build command with
-`OSFONTDIR="$HOME/Library/Fonts//:"`.
+The two variables put the bundled fonts first in TeX's search paths. The trailing
+colons keep the default search paths available. You can substitute any course
+`.tex` file in the command. If you move a template outside the repository, then
+use absolute paths to these font directories or install the fonts on your
+system. LaTeX uses Latin Modern when IBM Plex is unavailable and requires Charis
+SIL for the place-of-learning statement.
 
 ## Convert a syllabus
 
