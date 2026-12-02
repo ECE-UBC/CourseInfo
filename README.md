@@ -32,7 +32,25 @@ The two variables put the bundled fonts first in XeLaTeX's search paths. The tra
 
 ## Convert a syllabus
 
-The converter takes a Word, Markdown, or LaTeX syllabus and writes it in either of the other two formats. Install Python 3.10 or later and Pandoc 3.x. Run these commands from the repository root to install the Python dependency in a virtual environment and display the converter's options.
+The converter takes a Word, Markdown, or LaTeX syllabus and writes it in either of the other two formats. It requires Python 3.10 or later and Pandoc 3.x.
+
+### Install Pandoc
+
+Use the command for your operating system.
+
+| Operating system | Installation command |
+| --- | --- |
+| macOS with Homebrew | `brew install pandoc` |
+| Windows with WinGet | `winget install --source winget --exact --id JohnMacFarlane.Pandoc` |
+| Debian or Ubuntu | `sudo apt install pandoc` |
+
+If your package manager offers Pandoc 2.x or you prefer an installer, then download the Pandoc 3.x package for your operating system and processor. Open the `.pkg` installer on macOS or the `.msi` installer on Windows. On Debian or Ubuntu, run `sudo dpkg -i` followed by the path to the downloaded `.deb` file. For other Linux distributions, follow the tarball instructions. [Pandoc releases](https://github.com/jgm/pandoc/releases) · [Pandoc installation guide](https://pandoc.org/installing.html)
+
+Open a new terminal and run `pandoc --version`. The first line should report Pandoc 3.x. The converter looks for `pandoc` on your terminal's `PATH`.
+
+### Set up the converter
+
+Run these commands from the repository root to install the Python dependency in a virtual environment and display the converter's options.
 
 ```sh
 python3 -m venv .venv
