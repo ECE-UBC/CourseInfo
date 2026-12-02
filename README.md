@@ -1,9 +1,6 @@
 # UBC ECE CourseInfo
 
-This repository contains syllabus templates and December 2026 instructor-review
-copies for 66 UBC Electrical and Computer Engineering courses. Course copies
-have placeholders for information still under review. Consult the current course
-syllabus or teaching team for offerings and requirements.
+We maintain course syllabi and templates for Electrical and Computer Engineering (ECE) courses at the University of British Columbia (UBC). The templates provide fields for the syllabus content required by UBC Senate Policy V-130 and for engineering accreditation details such as graduate attributes and accreditation units. [UBC Senate Policy V-130](https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/content-and-distribution-course-syllabi)
 
 ## Start a syllabus
 
@@ -15,27 +12,15 @@ Copy the template for the format you want to edit.
 | LaTeX | [Syllabus.tex](syllabus/templates/Syllabus.tex) |
 | Markdown | [Syllabus.md](syllabus/templates/Syllabus.md) |
 
-Each template includes the seven syllabus sections, the graduate attribute and
-accreditation unit tables, and a 13-week scaffold. Replace the placeholders with
-verified course information and adjust the weekly table to match the actual
-schedule. Use teaching weeks and relative assessment periods for a syllabus
-intended to remain reusable across offerings.
+Each template has seven sections, with tables for graduate attributes, accreditation units, and 13 teaching weeks. Replace the placeholders with verified course information and adjust the weekly table to match the course schedule. Use week numbers and relative assessment periods if you plan to reuse the syllabus across offerings.
 
 ### Fonts
 
-The template uses IBM Plex Sans for body text, IBM Plex Serif for the course
-title, and IBM Plex Mono for labels. LaTeX uses Charis SIL for the Musqueam
-name in the place-of-learning statement. The repository includes the font
-files and their SIL Open Font License (OFL) notices. [IBM Plex files and
-license](syllabus/fonts/ibm-plex/) · [Charis SIL file and
-license](syllabus/fonts/charis-sil/)
+The templates use IBM Plex Sans for body text, IBM Plex Serif for the course title, and IBM Plex Mono for labels. The LaTeX template uses Charis SIL for the Musqueam name in the place-of-learning statement. The font directories contain the files and their SIL Open Font License notices. [IBM Plex](syllabus/fonts/ibm-plex/) · [Charis SIL](syllabus/fonts/charis-sil/)
 
-For Word, install the bundled IBM Plex OpenType (`.otf`) files through your
-operating system, then reopen Word. The bundle includes Regular, Bold, Italic
-and Bold Italic for each IBM Plex family.
+For Word, install the bundled IBM Plex OpenType (`.otf`) files through your operating system and reopen Word. Each IBM Plex family comes in Regular, Bold, Italic, and Bold Italic.
 
-The LaTeX template includes its own preamble. To compile it using the bundled
-fonts, install XeLaTeX and run this command from the repository root.
+To build a Portable Document Format (PDF) copy from the self-contained LaTeX template, install XeLaTeX and `latexmk`, then run the following command from the repository root.
 
 ```sh
 OPENTYPEFONTS="$PWD/syllabus/fonts/ibm-plex:" \
@@ -43,17 +28,11 @@ TTFONTS="$PWD/syllabus/fonts/charis-sil:" \
 latexmk -xelatex syllabus/templates/Syllabus.tex
 ```
 
-The two variables put the bundled fonts first in TeX's search paths. The trailing
-colons keep the default search paths available. You can substitute any course
-`.tex` file in the command. If you move a template outside the repository, then
-use absolute paths to these font directories or install the fonts on your
-system. LaTeX uses Latin Modern when IBM Plex is unavailable and requires Charis
-SIL for the place-of-learning statement.
+The two variables put the bundled fonts first in XeLaTeX's search paths. The trailing colons retain the default search paths. To build a course syllabus, substitute its `.tex` file for the template path. If you move the template outside the repository, then use absolute paths to the font directories or install the fonts on your system. The template falls back to Latin Modern when IBM Plex is unavailable and requires Charis SIL for the place-of-learning statement.
 
 ## Convert a syllabus
 
-Install Python 3.10+, Pandoc 3.x, and the Python dependency. Run these commands
-from the repository root.
+The converter takes a Word, Markdown, or LaTeX syllabus and writes it in either of the other two formats. Install Python 3.10 or later and Pandoc 3.x. Run these commands from the repository root to install the Python dependency in a virtual environment and display the converter's options.
 
 ```sh
 python3 -m venv .venv
@@ -62,50 +41,27 @@ python -m pip install -r syllabus/requirements.txt
 python syllabus/convert.py --help
 ```
 
-Pass the input filename and a new output filename. The filename extensions select
-the conversion. The output directory must already exist.
+Pass the input path and a new output path in an existing directory. The converter selects the formats from the filename extensions and refuses to overwrite an existing file. The commands below use the CPEN 211 syllabus as input.
 
-| From | To | Example |
+| From | To | Command |
 | --- | --- | --- |
-| Markdown | Word | `python syllabus/convert.py MyCourse.md MyCourse.docx` |
-| Markdown | LaTeX | `python syllabus/convert.py MyCourse.md MyCourse.tex` |
-| Word | Markdown | `python syllabus/convert.py MyCourse.docx FromWord.md` |
-| Word | LaTeX | `python syllabus/convert.py MyCourse.docx FromWord.tex` |
-| LaTeX | Markdown | `python syllabus/convert.py MyCourse.tex FromLaTeX.md` |
-| LaTeX | Word | `python syllabus/convert.py MyCourse.tex FromLaTeX.docx` |
+| Markdown | Word | `python syllabus/convert.py courses/CPEN211/CPEN211_Syllabus.md CPEN211_FromMarkdown.docx` |
+| Markdown | LaTeX | `python syllabus/convert.py courses/CPEN211/CPEN211_Syllabus.md CPEN211_FromMarkdown.tex` |
+| Word | Markdown | `python syllabus/convert.py courses/CPEN211/CPEN211_Syllabus.docx CPEN211_FromWord.md` |
+| Word | LaTeX | `python syllabus/convert.py courses/CPEN211/CPEN211_Syllabus.docx CPEN211_FromWord.tex` |
+| LaTeX | Markdown | `python syllabus/convert.py courses/CPEN211/CPEN211_Syllabus.tex CPEN211_FromLaTeX.md` |
+| LaTeX | Word | `python syllabus/convert.py courses/CPEN211/CPEN211_Syllabus.tex CPEN211_FromLaTeX.docx` |
 
-Use one editable copy as your source. Compare converted copies before
-incorporating edits made independently in another format. The script refuses to
-replace an existing output file. XeLaTeX is needed only to compile a PDF.
-For a PDF that follows the Word layout, export from Word.
+The converter carries text, headings, tables, links, and ordinary inline formatting across formats. Each format controls its own typography and page breaks. Keep one editable copy as your source. If you edit copies in two formats, then compare them before incorporating changes from both. To build a PDF, compile the LaTeX file with XeLaTeX or export from Word to use the Word layout.
 
-### What to retain while editing
+### Editing files for conversion
 
-- **Markdown.** Keep the YAML header, block comments and section order. Set
-  `course_code` to the compact identifier (for example, `ELEC201`) and put
-  the display code, title and credits in the title heading. Use pipe tables
-  with the template's columns, `<br>` for a line break in a table cell, and
-  `\|` for a literal pipe. Add or remove body rows as needed.
-- **Word.** Keep the template's paragraph and table styles and resolve tracked
-  changes and review comments before converting. Word output uses the shared
-  blank layout, or the bundled course layout when the course code matches a course in
-  this repository. To use a different matching syllabus as the
-  layout, pass `--reference path/to/layout.docx`. Use a matching reference for
-  material such as a capstone's second weekly table or a custom section layout.
-- **LaTeX.** Edit the document body, including text and cell contents, and
-  retain the syllabus commands, block comments and table wrappers. In a repeating table, keep
-  both copies of the header row in sync. The reader uses the first copy.
-  LaTeX files in `courses/` and those generated by the script are supported.
+Keep the structure that the converter uses to identify headings, text, and tables. Review markup in Word, custom LaTeX commands, figures, and merged or nested tables fall outside the supported syllabus format.
 
-The converter carries the syllabus text, headings, tables, links and ordinary
-inline formatting between formats. Each output uses its own pagination and
-typography. Word review markup, custom LaTeX commands, figures and merged or
-nested tables fall outside the supported syllabus format.
+- For Markdown, keep the metadata header at the top of the file, the comments that mark content blocks, and the section order. Use a course code without spaces in `course_code` (for example, `ELEC201`) and put the displayed code, title, and credits in the title heading. Keep the template's table columns and add or remove body rows as needed. Use `<br>` for a line break inside a cell and `\|` for a literal vertical bar.
+- For Word, keep the template's paragraph and table styles and resolve tracked changes and review comments before converting. For Word output, the converter uses the bundled Word syllabus if it finds one for the course code. Otherwise, it uses the blank Word template. Pass `--reference path/to/layout.docx` to use a Word file with the same structure as your input, such as a capstone layout with a second weekly table.
+- For LaTeX, edit the document body and retain the syllabus commands, block comments, and markup around each table. If a header row repeats across pages, then update both copies of the row in the source. The converter reads the first copy. It accepts the LaTeX files in `courses/` and the files it generates.
 
 ## Course files
 
-Each directory in [courses](courses/) is named for the course code and contains
-the editable `<COURSE>_Syllabus.md`, `<COURSE>_Syllabus.docx` and
-`<COURSE>_Syllabus.tex`. The two PDFs are identifiable by filename.
-`<COURSE>_Syllabus.pdf` comes from Word, and
-`<COURSE>_Syllabus_LaTeX.pdf` comes from LaTeX.
+The [courses directory](courses/) has one folder per course code. Each folder contains the editable `<COURSE>_Syllabus.md`, `<COURSE>_Syllabus.docx`, and `<COURSE>_Syllabus.tex` files. The Word export is `<COURSE>_Syllabus.pdf`, and the LaTeX export is `<COURSE>_Syllabus_LaTeX.pdf`.
